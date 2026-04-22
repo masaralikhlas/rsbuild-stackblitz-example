@@ -1,4 +1,6 @@
 # Rsbuild project
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmasaralikhlas%2Frsbuild-stackblitz-example.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmasaralikhlas%2Frsbuild-stackblitz-example?ref=badge_shield)
+
 
 <p>
   <a target="_blank" href="https://stackblitz.com/fork/github/rstackjs/rsbuild-stackblitz-example">
@@ -37,3 +39,7 @@ Preview the production build locally:
 ```bash
 pnpm preview
 ```
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmasaralikhlas%2Frsbuild-stackblitz-example.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmasaralikhlas%2Frsbuild-stackblitz-example?ref=badge_large)
